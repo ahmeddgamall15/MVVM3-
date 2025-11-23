@@ -23,6 +23,7 @@
                    FontSize="16"
                    Margin="0,20,0,0"/>
         <Label Content="Hello Hello!!" />
+        <Label Content="oNE More Time!!! :)" />
 
     </StackPanel>
 
